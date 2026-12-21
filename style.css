@@ -1,0 +1,257 @@
+@media (forced-colors: active) {
+  * {
+    forced-color-adjust: none;
+  }
+}
+body{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrzjHR2M9VKbCeDgVj2tnFwjgg3vjphtM1-0DUX3b6Uz3n2PQ9HGBQnBs&s=10);
+ background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    min-height: 100vh;
+    
+    
+}
+h1,.text {
+    color: goldenrod;
+    text-align: center;
+    font-size: 40px;
+    transition:3s;
+  }
+  
+h1:hover,.text:hover{
+  transform:scale(1.5) rotateX(360deg);
+  color:cyan;
+}
+
+
+nav {
+  display: flex;
+   flex-direction: row;
+   	justify-content: center;
+gap:15px;
+}
+
+nav a {
+    color: rgb(103, 94, 103);
+    font-size: 20px;
+    text-decoration: none;
+    transition:2s;
+    border-radius: 10px;
+    border:3px solid black;
+    background-color:greenyellow;
+     width: 150px;
+     text-align: center;
+    animation:3s jump infinite;
+  }
+  
+ 
+
+
+  
+@keyframes jump{
+  0%{ 
+    color:blue;
+  }
+  50%{
+    color:cornflowerblue;
+  }
+  100%{
+    color:linen;
+  }
+}
+
+  nav a:hover{
+    color:yellow;
+    transform:scale(1.1);
+  }
+  .bloc {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+  .foto1,
+  .foto2,
+  .foto3{
+    height: 250px;
+    width: 250px;
+  }
+  .card1,
+.card2,
+.card3 {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    box-shadow: 0 0 30px black;
+    margin-top:50px;
+}
+.card1 h2,
+.card2 h2,
+.card3 h2 {
+    min-height: 60px;
+    text-align: center;
+}
+ .card1,
+.card2,
+.card3 {
+  border-radius: 15px;
+  border:2px solid red;
+  background: gold;
+  color:forestgreen;
+  padding: 15px;
+  transition:3s;
+}
+.card1:hover,
+.card2:hover,
+.card3:hover{
+  transform:scale(1.1)translateY(-5px);
+} 
+.sport{
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW-NYbQsfdy5Udj1pksDGVAAvVPaPXF-JpODpRCNDEBjlZra4PZhfTyPh2&s=10);
+background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+     min-height: 50vh;
+  
+}
+.sport h1{
+  color:white;
+  text-align: center;
+  font-size: 50px;
+  transform:none;
+  border-radius:20px;
+  border:3px solid white;
+  background-color: black;
+ width: 300px;
+    margin: auto;
+    animation: 3s glow infinite ;
+}
+.sport nav  {
+  display: flex;
+flex-direction: row;
+   	justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.sport nav a{
+    color:black;
+      width: 150px;
+      transform:none;
+      animation: 3s glow infinite ;
+      border: 3px groove gold;
+      border-radius:20px;
+      text-align: center;
+       }
+       .sport h2,h3{
+    color:aqua;
+  }
+  ul li{
+    color:#11FF22;
+  }
+  .f{
+    border-radius: 25px;
+    border:3px solid gold;
+    background-color: aqua;
+    width: 300px;
+    padding:10px;
+     animation: 3s glow infinite ;
+     
+}
+  
+  .sport img {
+    width: 250px;
+    margin: auto;
+}
+.text2{
+  text-align: center;
+  animation: 3s glow infinite ;
+}
+.sport article{
+  margin-top: 30px;
+   
+}
+  .sport div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .sport p {
+    color: black;
+    padding-left: 30px;
+}
+@keyframes glow{
+  0%{
+    background-color:greenyellow;
+    color:fuchsia;
+  }
+  50%{
+    background-color:fuchsia;
+    color:greenyellow;
+  }
+  100%{
+    background-color:greenyellow;
+    color:fuchsia;
+  }
+
+}
+
+@media (max-width: 600px){
+  .bloc,
+  .sport {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+  .foto1,
+  .foto2,
+  .foto3{
+   width: 100%;
+  }
+
+  
+
+nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+    transform: none;
+    align-items: center;
+    gap:5px;
+   
+}
+.sport nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+} 
+
+.card1,
+.card2,
+.card3{
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.sport article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.sport img {
+    width: 250px;
+    margin: auto;
+}
+}
